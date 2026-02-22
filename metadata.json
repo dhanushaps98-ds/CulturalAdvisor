@@ -1,0 +1,5 @@
+{
+  "name": "Ayubowan: Sri Lanka Cultural & Ethical Tour Advisor",
+  "description": "An AI-powered travel companion for Sri Lanka, focusing on cultural etiquette, ethical tourism, and personalized itineraries.",
+  "requestFramePermissions": ["geolocation"]
+}
